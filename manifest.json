@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "GuardRail — Web Security Scanner",
+  "version": "1.0.0",
+  "description": "Real-time front-end security auditing. Detects 10+ vulnerability classes including XSS vectors, exposed secrets, insecure forms, missing SRI, and more.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "GuardRail Security Scanner"
+  },
+  "icons": {
+    "16":  "icons/icon16.png",
+    "48":  "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

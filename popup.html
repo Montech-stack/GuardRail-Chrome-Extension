@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GuardRail</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="header">
+    <div class="logo">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+        <path d="M12 2L3 7v5c0 5.25 3.75 10.15 9 11.35C17.25 22.15 21 17.25 21 12V7L12 2z"
+          fill="none" stroke="#00c896" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M9 12l2 2 4-4" stroke="#00c896" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="logo-text">GuardRail</span>
+    </div>
+    <span class="version">v1.0</span>
+  </div>
+
+  <div class="url-bar" id="urlBar">—</div>
+
+  <div class="idle-state" id="idleState">
+    <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+      <path d="M12 2L3 7v5c0 5.25 3.75 10.15 9 11.35C17.25 22.15 21 17.25 21 12V7L12 2z"
+        fill="none" stroke="#334155" stroke-width="1.5"/>
+      <path d="M9 12l2 2 4-4" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+    <p>Click Scan to audit this page</p>
+  </div>
+
+  <div class="results-state hidden" id="resultsState">
+    <div class="summary-bar" id="summaryBar"></div>
+    <div class="findings-list" id="findingsList"></div>
+  </div>
+
+  <div class="loading-state hidden" id="loadingState">
+    <div class="spinner"></div>
+    <p>Scanning page…</p>
+  </div>
+
+  <div class="clean-state hidden" id="cleanState">
+    <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+      <path d="M12 2L3 7v5c0 5.25 3.75 10.15 9 11.35C17.25 22.15 21 17.25 21 12V7L12 2z"
+        fill="none" stroke="#00c896" stroke-width="1.5"/>
+      <path d="M9 12l2 2 4-4" stroke="#00c896" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <p class="clean-title">No issues detected</p>
+    <p class="clean-sub">This page passed all GuardRail checks.</p>
+  </div>
+
+  <div class="footer">
+    <button class="scan-btn" id="scanBtn">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none">
+        <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2"/>
+        <path d="m21 21-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      Scan Page
+    </button>
+    <button class="rescan-btn hidden" id="rescanBtn">↻ Re-scan</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
